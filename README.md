@@ -21,16 +21,9 @@ Researchers wishing to access the Taiwan Biobank dataset can apply through the o
 
 ### Public Databases Used
 * **JASPAR 2020 (ChIP-seq & TFBS Profiles)**: https://jaspar.genereg.net/ (Matrix ID: MA0511.1)
-* **GTEx Portal (v8 eQTL/sQTL Data)**: https://www.gtexportal.org/
 * **NCBI Human Reference Genome (GRCh37/hg19)**: https://www.ncbi.nlm.nih.gov/
 
 ### Sample / Demo Dataset
 To demonstrate and test the computational pipeline, a small synthetic dataset (`data/toy_sample.vcf`) containing randomized genomic coordinates and dummy variants is provided in this repository. 
 
-```bash
-git clone [https://github.com/your-username/TFBS-OA-Pipeline.git](https://github.com/your-username/TFBS-OA-Pipeline.git)
-cd TFBS-OA-Pipeline
-pip install -r requirements.txt
 
-To run the pipeline with the test dataset:
-python scripts/01_tfbs_alignment.py --input data/toy_sample.vcf --output results/
