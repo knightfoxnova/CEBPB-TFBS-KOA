@@ -24,6 +24,6 @@ Researchers wishing to access the Taiwan Biobank dataset can apply through the o
 * **NCBI Human Reference Genome (GRCh37/hg19)**: https://www.ncbi.nlm.nih.gov/
 
 ### Sample / Demo Dataset
-To demonstrate and test the computational pipeline, a small synthetic dataset (`data/toy_sample.vcf`) containing randomized genomic coordinates and dummy variants is provided in this repository. 
+To demonstrate and test the computational pipeline, a small synthetic dataset (`toy_sample_variants.tsv`) containing randomized genomic coordinates and dummy variants is provided in this repository. 
 
 
